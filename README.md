@@ -2,7 +2,7 @@
 
 ![Language](https://img.shields.io/badge/Language-Go-00ADD8?logo=go&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
-![Progress](https://img.shields.io/badge/Progress-2%2F90-blue)
+![Progress](https://img.shields.io/badge/Progress-3%2F90-blue)
 ![Learning](https://img.shields.io/badge/Learning-In%20Public-success)
 
 ## Overview
@@ -94,7 +94,7 @@ The technologies above are planned and will be introduced progressively througho
 
 - [x] Lesson 01 — Project Initialization
 - [x] Lesson 02 — Data Types and Operators
-- [ ] Lesson 03 — Struct and Data Modeling
+- [x] Lesson 03 — Struct and Data Modeling
 - [ ] Lesson 04 — Pointer and Memory
 - [ ] Lesson 05 — Functions
 - [ ] Lesson 06 — Method Receivers
